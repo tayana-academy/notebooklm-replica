@@ -2,6 +2,11 @@
 
 This project wraps `notebooklm-kit` behind HTTP endpoints so other services can call it.
 
+## Install dependencies
+```bash
+npm install
+```
+
 ## Start
 
 ```bash
