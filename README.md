@@ -8,6 +8,10 @@ This project wraps `notebooklm-kit` behind HTTP endpoints so other services can 
 npm start
 ```
 
+copy .env.example to .env and add your notebooklm auth token or cookies
+cp .env.example .env
+
+
 Server defaults:
 - `HOST=127.0.0.1`
 - `PORT=3000`
